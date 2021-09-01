@@ -19,9 +19,21 @@
 <pre>
 <code>
          // Add a new document with a generated id
-       const res = await database.'collectionName'.add({
+       const res = await database.'collectionName'.add({//obj goes here
                  name: 'Tokyo',
                  country: 'Japan'
+         });
+       console.log('Added document with ID: ', res.id);
+</pre>
+</code>
+
+3. Update a document in firebase.firestore() i.e. database
+**done by update method**
+<pre>
+<code>
+         // update doc
+       await database.'collectionName'.doc('docNamegoesHere/doc id').update({
+            keyToUpdate: [...spreadPrev, updatedValue]
          });
        console.log('Added document with ID: ', res.id);
 </pre>
