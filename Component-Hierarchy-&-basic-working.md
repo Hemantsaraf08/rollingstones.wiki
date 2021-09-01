@@ -1,1 +1,2 @@
+![component Heirarchy 1 basic](https://user-images.githubusercontent.com/45121940/131721021-9a08aef6-ecb4-41c6-b4e4-985c8340036a.jpg)
 ![diag2](https://user-images.githubusercontent.com/45121940/131720734-e6b153f5-54b2-4e62-b341-10e8a8e9bae6.png)
